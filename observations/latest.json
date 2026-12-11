@@ -1,10 +1,10 @@
 {
-  "snapshot_id": "48708176695",
-  "timestamp": "2026-12-11T11:45:46+08:00",
-  "snapshot_path": "snapshots/2026-12-11/114546_48708176695.json",
-  "raw_path": "raw/2026-12-11/114546_48708176695.json",
-  "raw_sha256": "eb6ff2bfa784ab9ed0eee149beada8467c3d11301619db31d05102461989b4ee",
-  "trend_path": "trends/2026-12-11/114546_48708176695.json",
+  "snapshot_id": "48709994791",
+  "timestamp": "2026-12-11T12:00:46+08:00",
+  "snapshot_path": "snapshots/2026-12-11/120046_48709994791.json",
+  "raw_path": "raw/2026-12-11/120046_48709994791.json",
+  "raw_sha256": "410db76ee4b5c65300d3d045e577ef805e101f336cad2863fcaf66747208d17f",
+  "trend_path": "trends/2026-12-11/120046_48709994791.json",
   "source": "weibo/official-desktop-hotsearch-v1",
-  "previous_snapshot_id": "48706298759"
+  "previous_snapshot_id": "48708176695"
 }
