@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "source": "weibo/official-desktop-hotsearch-v1",
+  "run_id": "50438001867",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "started_at": "2026-12-19T11:31:01+08:00",
+  "status": "success",
+  "snapshot_id": "50438001867",
+  "error": null,
+  "previous_attempt_key": "50436522944/1",
+  "snapshot_path": "snapshots/2026-12-19/113102_50438001867.json",
+  "raw_path": "raw/2026-12-19/113102_50438001867.json",
+  "raw_sha256": "7d9b040e95c380641c83d240cd0d37f3a372fc12d69c0f0d041dbba0f81684bb",
+  "topic_count": 52,
+  "ranked_topic_count": 50,
+  "received_at": "2026-12-19T11:31:02+08:00",
+  "finished_at": "2026-12-19T11:31:03+08:00",
+  "attempt_at": "2026-12-19T11:31:03+08:00"
+}
