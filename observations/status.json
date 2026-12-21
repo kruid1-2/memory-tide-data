@@ -1,14 +1,14 @@
 {
-  "last_success_at": "2026-12-21T11:30:33+08:00",
-  "last_snapshot_path": "snapshots/2026-12-21/113033_50721588628.json",
-  "last_success_run_id": "50721588628",
+  "last_success_at": "2026-12-21T11:45:32+08:00",
+  "last_snapshot_path": "snapshots/2026-12-21/114532_50723312311.json",
+  "last_success_run_id": "50723312311",
   "consecutive_failures": 0,
   "schema_version": "1.0",
   "source": "weibo/official-desktop-hotsearch-v1",
   "expected_interval_seconds": 900,
-  "last_attempt_at": "2026-12-21T11:30:33+08:00",
+  "last_attempt_at": "2026-12-21T11:45:32+08:00",
   "last_attempt_status": "success",
-  "last_attempt_run_id": "50721588628",
+  "last_attempt_run_id": "50723312311",
   "last_attempt_number": 1,
   "last_error": null
 }
