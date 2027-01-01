@@ -1,0 +1,20 @@
+{
+  "schema_version": "1",
+  "run_id": "53157299028",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "trigger_source": "cloudflare-cron",
+  "dispatch_id": "cf-1798816500",
+  "scheduled_at": "2027-01-01T15:15:00Z",
+  "dispatched_at": "2027-01-01T15:15:34.021Z",
+  "window_id": "1798816500",
+  "workflow_created_at": "2027-01-01T15:15:34Z",
+  "workflow_started_at": "2027-01-01T15:15:34Z",
+  "admitted_at": "2027-01-01T23:16:06+08:00",
+  "status": "success",
+  "canonical_run_id": "53157299028",
+  "snapshot_timestamp": "2027-01-01T23:16:07+08:00",
+  "raw_sha256": "3295f34f2bfd56f79335afb88dc7ec5cf94644cf545b4ec9b91f58512d73ba00",
+  "quality": [],
+  "local_files_finished_at": "2027-01-01T23:16:07+08:00"
+}
